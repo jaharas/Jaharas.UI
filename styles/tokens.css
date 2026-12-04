@@ -1,0 +1,33 @@
+/*
+ * Design tokens (docs/lld.md, A3). Components use these through the
+ * Tailwind names mapped in app/globals.css, never raw hex values.
+ */
+:root {
+  /* Colour */
+  --paper: #f7f2ec;
+  --paper-raised: #fffdfa;
+  --ink: #2a2421;
+  --ink-soft: #6b5f58;
+  --line: #e4d9cf;
+  --rose: #b4746a; /* decoration and large text only */
+  --rose-ink: #8e4f47; /* text and primary button fill */
+  --leaf: #3f6b4f;
+  --alert: #a23b2e;
+  --amber: #8a5a0b;
+
+  /* Layout */
+  --gutter: 16px;
+  --content-max: 1200px;
+  --header-h: 64px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-hover: 160ms;
+  --dur-section: 240ms;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 32px;
+  }
+}
